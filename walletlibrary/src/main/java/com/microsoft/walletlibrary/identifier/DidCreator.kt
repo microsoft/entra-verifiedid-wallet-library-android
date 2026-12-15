@@ -14,7 +14,7 @@ import org.erdtman.jcs.JsonCanonicalizer
 
 internal object DidCreator {
 
-    // Creates a DID from Public Key JWK and a DID method. Currently only P-256 keys and did:jwk are supported.
+    // Creates a did:jwk DID from an EC public key JWK.
     fun createDid(jwk: JWK, didMethod: DidMethod): String {
         if (jwk.keyType.value != KeyGenAlgorithms.EC.name) {
             throw HolderIdentifierCreationException("Only EC keys are supported", VerifiedIdExceptions.HOLDER_IDENTIFIER_EXCEPTION.value)

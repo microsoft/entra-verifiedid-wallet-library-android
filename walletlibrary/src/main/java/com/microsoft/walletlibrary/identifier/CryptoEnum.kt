@@ -14,5 +14,7 @@ internal enum class KeyGenAlgorithms {
 
 internal enum class JsonWebAlgorithm(val value: KeyGenAlgorithm) {
     ES256(KeyGenAlgorithm.P256),
-    ES256K(KeyGenAlgorithm.Secp256k1)
+    ES256K(KeyGenAlgorithm.Secp256k1),
+    ES384(KeyGenAlgorithm.P384),
+    ES512(KeyGenAlgorithm.P521)
 }

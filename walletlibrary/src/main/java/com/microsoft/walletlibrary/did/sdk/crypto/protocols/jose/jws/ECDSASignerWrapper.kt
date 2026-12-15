@@ -20,7 +20,7 @@ internal class ECDSASignerWrapper(private val holderIdentifier: HolderIdentifier
     }
 
     override fun supportedJWSAlgorithms(): MutableSet<JWSAlgorithm> {
-        return mutableSetOf(JWSAlgorithm("ES256K"), JWSAlgorithm("ES256"))
+        return mutableSetOf(JWSAlgorithm("ES256K"), JWSAlgorithm("ES256"), JWSAlgorithm.ES384, JWSAlgorithm.ES512)
     }
 
     override fun sign(header: JWSHeader?, signingInput: ByteArray?): Base64URL {
