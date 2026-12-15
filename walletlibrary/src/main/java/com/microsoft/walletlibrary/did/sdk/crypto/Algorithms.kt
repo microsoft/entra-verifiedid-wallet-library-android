@@ -44,6 +44,10 @@ internal abstract class KeyGenAlgorithm(val name: String, val provider: String?,
     object Secp256k1 : KeyGenAlgorithm(KeyGenAlgorithms.EC.name, null, Curve.SECP256K1.toECParameterSpec())
 
     object P256 : KeyGenAlgorithm(KeyGenAlgorithms.EC.name, null, Curve.P_256.toECParameterSpec())
+
+    object P384 : KeyGenAlgorithm(KeyGenAlgorithms.EC.name, null, Curve.P_384.toECParameterSpec())
+
+    object P521 : KeyGenAlgorithm(KeyGenAlgorithms.EC.name, null, Curve.P_521.toECParameterSpec())
 }
 
 internal abstract class MacAlgorithm(val name: String, val provider: String?) {
